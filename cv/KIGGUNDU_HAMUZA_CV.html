@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiggundu Hamuza – CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b1220; --navy2:#111a2e; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --green:#10b981; --green-d:#059669; --sky:#0ea5e9; --paper:#ffffff; --soft:#f1f5f9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#e5e7eb;font-family:Inter,system-ui,sans-serif;color:var(--ink);font-size:10.2pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  @page{size:A4;margin:0}
+  .page{width:210mm;height:297mm;background:var(--paper);margin:0 auto;display:grid;grid-template-columns:68mm 1fr;position:relative;overflow:hidden}
+  .page + .page{margin-top:8mm}
+  @media print{html,body{background:#fff}.page+.page{margin-top:0}.page{page-break-after:always}}
+  /* Sidebar */
+  .side{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#e2e8f0;padding:12mm 7mm 10mm 8mm;position:relative}
+  .side::before{content:"";position:absolute;inset:0;background:radial-gradient(60mm 60mm at 0% 0%,rgba(16,185,129,.28),transparent 60%),radial-gradient(50mm 50mm at 100% 100%,rgba(14,165,233,.22),transparent 60%);pointer-events:none}
+  .side > *{position:relative}
+  .photo{width:44mm;height:44mm;border-radius:50%;object-fit:cover;object-position:top;display:block;margin:0 auto 5mm;border:3px solid var(--green);box-shadow:0 0 0 5px rgba(16,185,129,.18)}
+  .side h4{font-family:'Space Grotesk',sans-serif;font-size:9.4pt;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin:7mm 0 2.6mm;display:flex;align-items:center;gap:6px}
+  .side h4::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--green),transparent)}
+  .side h4:first-of-type{margin-top:0}
+  .contact li{list-style:none;display:flex;gap:7px;align-items:flex-start;font-size:8.7pt;margin-bottom:2.2mm;color:#cbd5e1;word-break:break-word}
+  .contact svg{width:11px;height:11px;flex:none;margin-top:2px;fill:var(--green)}
+  .contact a{color:#e2e8f0;text-decoration:none}
+  .skill{margin-bottom:2.6mm}
+  .skill .n{display:flex;justify-content:space-between;font-size:8.6pt;color:#e2e8f0;margin-bottom:1.1mm}
+  .skill .n b{font-weight:600}
+  .bar{height:4px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--sky));border-radius:3px}
+  .tags{display:flex;flex-wrap:wrap;gap:4px}
+  .tags span{font-size:7.6pt;padding:2px 7px;border:1px solid rgba(255,255,255,.18);border-radius:999px;color:#e2e8f0;background:rgba(255,255,255,.05)}
+  .lang li{list-style:none;font-size:8.8pt;margin-bottom:1.5mm;display:flex;justify-content:space-between;color:#e2e8f0}
+  .lang li span{color:#94a3b8}
+  .award{margin-bottom:2.8mm;padding-left:3mm;border-left:2px solid var(--green)}
+  .award b{display:block;font-size:8.7pt;color:#fff;font-weight:600;line-height:1.3}
+  .award small{display:block;font-size:7.9pt;color:#94a3b8;margin-top:.5mm}
+  .ref{margin-bottom:3mm;font-size:8.5pt;color:#cbd5e1;line-height:1.4}
+  .ref b{color:#fff;font-size:8.9pt;display:block}
+  /* Main */
+  .main{padding:12mm 10mm 10mm 9mm}
+  .name{font-family:'Space Grotesk',sans-serif;font-size:25pt;font-weight:700;letter-spacing:-.01em;line-height:1.05;color:var(--ink)}
+  .name span{color:var(--green-d)}
+  .role{font-family:'Space Grotesk',sans-serif;font-size:9.8pt;font-weight:600;color:var(--muted);margin-top:1.8mm;letter-spacing:.02em}
+  .role em{font-style:normal;color:var(--sky)}
+  .summary{margin-top:4mm;font-size:9.3pt;color:#334155;line-height:1.55;padding:3.5mm 4mm;background:var(--soft);border-left:3px solid var(--green);border-radius:0 6px 6px 0}
+  h2{font-family:'Space Grotesk',sans-serif;font-size:12.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);margin:4.5mm 0 2.6mm;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:6px;height:16px;background:linear-gradient(180deg,var(--green),var(--sky));border-radius:3px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  .job{position:relative;padding-left:5.5mm;margin-bottom:4.2mm}
+  .job::before{content:"";position:absolute;left:0;top:2.3mm;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(16,185,129,.18)}
+  .job::after{content:"";position:absolute;left:3px;top:6mm;bottom:-4mm;width:1px;background:var(--line)}
+  .job:last-child::after{display:none}
+  .jh{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
+  .jh h3{font-family:'Space Grotesk',sans-serif;font-size:11pt;font-weight:700;color:var(--ink)}
+  .jh .when{font-size:8.4pt;font-weight:600;color:var(--green-d);white-space:nowrap;background:rgba(16,185,129,.1);padding:1px 7px;border-radius:999px}
+  .org{font-size:9.2pt;color:var(--muted);font-weight:500;margin:.6mm 0 1.6mm}
+  .job ul{padding-left:4mm}
+  .job li{font-size:8.8pt;color:#334155;margin-bottom:1mm;line-height:1.42}
+  .job li b{color:var(--ink);font-weight:600}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:3mm 5mm}
+  .proj{border:1px solid var(--line);border-radius:7px;padding:2.2mm 2.8mm;background:#fff}
+  .proj b{font-family:'Space Grotesk',sans-serif;font-size:9.6pt;color:var(--ink);display:block}
+  .proj small{display:block;font-size:7.8pt;color:var(--green-d);font-weight:600;margin:.4mm 0 1mm}
+  .proj p{font-size:8pt;color:#475569;line-height:1.35}
+  .cert{display:flex;gap:3mm;align-items:flex-start;border:1px solid var(--line);border-radius:7px;padding:1.7mm 2.8mm;margin-bottom:1.7mm}
+  .cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 4mm}
+  .cert-grid .cert .badge{width:7.5mm;height:7.5mm;font-size:8pt}
+  .cert-grid .cert b{font-size:8.8pt}
+  .cert .badge{flex:none;width:9mm;height:9mm;border-radius:6px;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#fff;font-size:9pt;background:linear-gradient(135deg,var(--green),var(--sky))}
+  .cert b{font-size:9.4pt;color:var(--ink);display:block}
+  .cert span{font-size:8.3pt;color:var(--muted);display:block}
+  .cert a{font-size:7.8pt;color:var(--sky);text-decoration:none;word-break:break-all}
+  .ach{display:grid;grid-template-columns:1fr 1fr;gap:2mm 4mm}
+  .ach div{font-size:8.2pt;color:#334155;line-height:1.36;padding-left:3mm;border-left:2px solid var(--green)}
+  .ach b{color:var(--ink);font-weight:600}
+  .footer-note{position:absolute;bottom:3mm;right:10mm;font-size:7pt;color:#94a3b8}
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<section class="page">
+  <aside class="side">
+    <img class="photo" src="photo.jpg" alt="Kiggundu Hamuza">
+    <h4>Contact</h4>
+    <ul class="contact">
+      <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><span>+256 755 687 985</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><a href="mailto:kiggunduhamuza16@gmail.com">kiggunduhamuza16@gmail.com</a></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Kampala – Rubaga, Uganda</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.26.8-.58v-2.2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.33-1.76-1.33-1.76-1.1-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.92 1.23 3.22 0 4.6-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"/></svg><a href="https://github.com/hamuzah">github.com/hamuzah</a></li>
+    </ul>
+
+    <h4>Core Skills</h4>
+    <div class="skill"><div class="n"><b>Data Analysis &amp; Visualization</b><span>95%</span></div><div class="bar"><i style="width:95%"></i></div></div>
+    <div class="skill"><div class="n"><b>AI, ML &amp; Deep Learning</b><span>88%</span></div><div class="bar"><i style="width:88%"></i></div></div>
+    <div class="skill"><div class="n"><b>Full-Stack Development</b><span>90%</span></div><div class="bar"><i style="width:90%"></i></div></div>
+    <div class="skill"><div class="n"><b>Mobile Apps (Flutter / Expo)</b><span>82%</span></div><div class="bar"><i style="width:82%"></i></div></div>
+    <div class="skill"><div class="n"><b>Databases &amp; SQL</b><span>88%</span></div><div class="bar"><i style="width:88%"></i></div></div>
+    <div class="skill"><div class="n"><b>Systems &amp; IT Administration</b><span>85%</span></div><div class="bar"><i style="width:85%"></i></div></div>
+
+    <h4>Languages</h4>
+    <ul class="lang"><li>English <span>Fluent</span></li><li>Luganda <span>Native</span></li></ul>
+
+    <h4>Awards</h4>
+    <div class="award"><b>Academic Star Medal in Data Analytics</b><small>2024 · Pic-Ed – Eduskill</small></div>
+    <div class="award"><b>Award for Excellence in Artificial Intelligence</b><small>2024 · ALX Africa</small></div>
+    <div class="award"><b>First Class Distinction Award in ITS</b><small>2018 · UICT</small></div>
+  </aside>
+
+  <main class="main">
+    <h1 class="name">KIGGUNDU <span>HAMUZA</span></h1>
+    <div class="role">Data Analyst · Data Scientist · <em>AI Engineer</em> · Full-Stack Developer / Software Engineer · Computer Scientist</div>
+    <p class="summary">Data Analyst, Data Scientist and Software Engineer with 6+ years across banking, creative and manufacturing environments. I lead group-wide analytics at Picfare Group of Companies (Picfare Industries, Nytil, Henley Energies, Henley Properties, Drury Agro, Pic-Ed, Pan Africa Carriers), where I have served as <b>Group Data Analyst for the 2026 General Elections ballot-production programme</b> and the <b>AFCON Pamoja 2027 project</b>, turning high-stakes operational data into dashboards and decisions for executive leadership. I pair analytics with engineering: I architect full-stack platforms, mobile apps and AI-powered tools end to end, and hold Google's AI Professional Certificate.</p>
+
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="jh"><h3>Group Data Analyst &amp; Software Engineer</h3><span class="when">2024 – Present</span></div>
+      <div class="org">Picfare Group of Companies · Kampala, Uganda<br><span style="font-size:8.2pt;color:#64748b">Picfare Industries · Nytil · Henley Energies · Henley Properties Limited · Drury Agro · Pic-Ed · Pan Africa Carriers</span></div>
+      <ul>
+        <li><b>Group Data Analyst – 2026 General Elections ballot production:</b> owned the production-tracking and reconciliation data model across constituencies, delivered daily quality-control and progress dashboards to management and the client, and ensured every batch was accounted for from print to dispatch.</li>
+        <li><b>Group Data Analyst – AFCON Pamoja 2027 project:</b> built the planning, procurement and delivery analytics for the Group's contribution to the tournament programme, with KPI dashboards and weekly steering reports for decision-makers.</li>
+        <li><b>Group business intelligence:</b> lead analytics across all subsidiaries; design and maintain executive dashboards for sales, production, inventory and finance; run trend and forecasting analysis that feeds strategic planning.</li>
+        <li><b>Pic-Ed Learning Management System:</b> architected and developed a custom LMS for digital education, integrating learner-engagement data pipelines for real-time performance tracking and evidence-based teaching improvements.</li>
+        <li>Standardised data governance and reporting templates across subsidiaries and mentor junior analysts on SQL, Python and dashboard design.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="jh"><h3>IT Officer &amp; Web Developer</h3><span class="when">2020</span></div>
+      <div class="org">Potters Design House · Kampala, Uganda</div>
+      <ul>
+        <li>Provided technical support to creative teams; maintained hardware, software and network stability across design workstations and servers.</li>
+        <li>Managed digital assets, licences and backups; secured workstations and design servers; troubleshot performance issues across design tools.</li>
+        <li>Designed and developed company and client websites, improving the studio's online presence.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="jh"><h3>Systems Administrator (CRM)</h3><span class="when">2018</span></div>
+      <div class="org">Stanbic Bank Uganda · Kampala, Uganda</div>
+      <ul>
+        <li>Ensured optimal performance, security and availability of the bank's CRM platform; managed user access, monitored system health and applied updates and patches.</li>
+        <li>Collaborated with technical teams to integrate CRM with other banking platforms and resolve system issues, in line with data-governance and IT policies.</li>
+      </ul>
+    </div>
+    <div class="footer-note">Kiggundu Hamuza · Curriculum Vitae · Page 1 of 2</div>
+  </main>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<section class="page">
+  <aside class="side">
+    <h4>Education</h4>
+    <div class="award"><b>BSc Computer Science</b><small>Victoria University, Uganda · 2025 – Present</small></div>
+    <div class="award"><b>Data Science with Artificial Intelligence</b><small>WorldQuant University, USA · 2024 – 2025</small></div>
+    <div class="award"><b>Artificial Intelligence</b><small>ALX Africa, South Africa · 2023 – 2024</small></div>
+    <div class="award"><b>Data Analysis</b><small>Symbiosis (SCDL), India via Pic-Ed · 2023 – 2024</small></div>
+    <div class="award"><b>Full-Stack Development / Software Engineering</b><small>AccioJob, India · 2022 – 2024</small></div>
+    <div class="award"><b>Information Technology Science</b><small>Uganda Institute of Information &amp; Communications Technology (UICT) · 2016 – 2018</small></div>
+    <div class="award"><b>Ethical Hacking &amp; Cybersecurity</b><small>Cisco Networking Academy · 2025 – Present</small></div>
+
+    <h4>Tools &amp; Tech</h4>
+    <div class="tags">
+      <span>Python</span><span>Pandas</span><span>SQL</span><span>Power BI</span><span>Excel</span><span>Scikit-learn</span><span>TensorFlow</span><span>Generative AI</span><span>Prompt Engineering</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node / Express</span><span>Java</span><span>Spring Boot</span><span>Flutter</span><span>React Native</span><span>MongoDB</span><span>Prisma</span><span>Firebase</span><span>Docker</span><span>Git</span><span>Vercel</span>
+    </div>
+
+    <h4>Strengths</h4>
+    <div class="tags"><span>Leadership</span><span>Critical Thinking</span><span>Stakeholder Reporting</span><span>Problem Solving</span><span>Data Storytelling</span><span>Mentoring</span><span>Attention to Detail</span></div>
+
+    <h4>References</h4>
+    <div class="ref"><b>Mr. Mubiru Richard</b>Director Corporate Affairs, Picfare Group of Companies<br>richardmubiru2015@gmail.com</div>
+    <div class="ref"><b>Mr. Kiggundu Hamiis</b>Businessman<br>+256 701 651 400</div>
+  </aside>
+
+  <main class="main">
+    <h2 style="margin-top:0">Selected Projects</h2>
+    <div class="grid2">
+      <div class="proj"><b>Harvestly – Farmer Marketplace Platform</b><small>Next.js 15 · React 19 · Express · Prisma · MongoDB · Socket.IO · Expo</small><p>Multi-vendor marketplace with shop, admin command centre, API and Android/iOS app: live delivery tracking, farm-to-fork traceability with QR codes, role-based access and per-audience AI assistants.</p></div>
+      <div class="proj"><b>Book of Prayer – Ekitabo Ky'Esswala</b><small>Flutter · Offline-first · Luganda / Arabic / English</small><p>Published mobile app that digitises a 1996 Islamic prayer book into 9 chapters, 39 sections and 209 structured passages with transliteration, meaning and full source references.</p></div>
+      <div class="proj"><b>Group DMS &amp; Joban Design Library</b><small>TypeScript · Next.js · RBAC · MFA · QR codes</small><p>Enterprise document and records management system (audit trail, legal hold, retention) and a secure QR-based textile design portal for the Joban Group.</p></div>
+      <div class="proj"><b>Eduskill Online LMS &amp; Executive Dashboards</b><small>Next.js · Power BI · SQL · Python</small><p>Custom LMS for Pic-Ed with learner-engagement pipelines, plus the group-wide BI suite behind the election ballot and AFCON Pamoja 2027 programmes.</p></div>
+      <div class="proj" style="grid-column:1/-1"><b>More apps &amp; tools · github.com/hamuzah</b><small>TypeScript · Python · Flutter · React · Java</small><p>EdubotUg AI learning assistant, video-script automation, BOM routing &amp; costing engine, document QR verification, SACCO and rent-management mobile apps, movie app, plus React and Java applications on GitHub.</p></div>
+    </div>
+
+    <h2>Certifications</h2>
+    <div class="cert"><div class="badge">G</div><div><b>Google AI Professional Certificate (8 courses)</b><span>Google / Coursera · August 2026 · AI for data analysis, research, content, app building &amp; deployment</span><a href="https://coursera.org/verify/professional-cert/0CWGDPNB6RKE">coursera.org/verify/professional-cert/0CWGDPNB6RKE</a></div></div>
+    <div class="cert"><div class="badge">G</div><div><b>Google AI Essentials Specialization (5 courses)</b><span>Google / Coursera · August 2026 · AI tools, prompting, responsible AI &amp; productivity</span><a href="https://coursera.org/verify/specialization/KR032BEPTZ68">coursera.org/verify/specialization/KR032BEPTZ68</a></div></div>
+    <div class="cert-grid">
+      <div class="cert"><div class="badge">AI</div><div><b>Artificial Intelligence – Award for Excellence</b><span>ALX Africa · 2024</span></div></div>
+      <div class="cert"><div class="badge">DS</div><div><b>Data Science with Artificial Intelligence</b><span>WorldQuant University · 2024 – 2025</span></div></div>
+      <div class="cert"><div class="badge">DA</div><div><b>Data Analysis – Academic Star Medal</b><span>Symbiosis SCDL via Pic-Ed Eduskill · 2024</span></div></div>
+      <div class="cert"><div class="badge">C</div><div><b>Ethical Hacking &amp; Cybersecurity (in progress)</b><span>Cisco Networking Academy · 2025 – Present</span></div></div>
+    </div>
+
+    <h2>Key Achievements</h2>
+    <div class="ach">
+      <div><b>National-scale analytics lead</b> on the 2026 General Elections ballot production and the AFCON Pamoja 2027 project.</div>
+      <div><b>Shipped a production LMS and a published mobile app</b> while running group-wide business intelligence.</div>
+      <div><b>Google AI Professional Certificate</b> with a portfolio of 20+ AI artifacts and a custom-built AI solution.</div>
+      <div><b>Three awards</b> for excellence in data analytics, artificial intelligence and IT.</div>
+    </div>
+    <div class="footer-note">Kiggundu Hamuza · Curriculum Vitae · Page 2 of 2</div>
+  </main>
+</section>
+</body>
+</html>

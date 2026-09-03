@@ -1,0 +1,4 @@
+# Raw source documents (original PDFs, unedited photo) - not part of the site
+_source_docs/
+.DS_Store
+Thumbs.db

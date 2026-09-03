@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiggundu Hamuza – Data Analyst · Data Scientist · AI Engineer · Full-Stack Developer / Software Engineer · Computer Scientist</title>
+  <meta name="description" content="Portfolio of Kiggundu Hamuza — Group Data Analyst at Picfare Group, AI Engineer and Full-Stack Developer in Kampala, Uganda. Dashboards, AI solutions, web and mobile apps.">
+  <meta name="keywords" content="Kiggundu Hamuza, Data Analyst Uganda, AI Engineer Kampala, Full Stack Developer, Power BI, React, Next.js, Flutter, Picfare">
+  <meta name="author" content="Kiggundu Hamuza">
+  <meta name="theme-color" content="#10b981">
+  <meta property="og:title" content="Kiggundu Hamuza – Data Analyst · Data Scientist · AI Engineer · Full-Stack Developer / Software Engineer · Computer Scientist">
+  <meta property="og:description" content="Turning data into decisions and ideas into products. Group Data Analyst, AI Engineer and Full-Stack Developer based in Kampala.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/covers/harvestly.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310b981'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='white'%3EKH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div>
+      <div class="loader-name"><span>K</span><span>I</span><span>G</span><span>G</span><span>U</span><span>N</span><span>D</span><span>U</span><span class="sp">&nbsp;</span><span>H</span><span>A</span><span>M</span><span>U</span><span>Z</span><span>A</span><span class="dot">.</span></div>
+      <div class="loader-bar"><i></i></div>
+    </div>
+  </div>
+
+  <div class="cursor"></div><div class="cursor-ring"></div>
+  <div id="progress"></div>
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <div class="container">
+      <div class="nav-inner glass">
+        <a href="#top" class="brand"><span class="mark">KH</span> Kiggundu Hamuza</a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" data-toggle-theme aria-label="Toggle color theme" title="Toggle color theme">
+            <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+          <a href="#contact" class="btn btn-primary btn-sm btn-hire magnetic">Hire me</a>
+          <button class="icon-btn burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    <a href="#contact" class="btn btn-primary" style="margin-top:16px;font-size:1rem">Hire me</a>
+  </div>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="hero-text">
+          <div class="hero-badge glass"><span class="pulse"></span> Available for data, AI &amp; software projects</div>
+          <h1>
+            <span class="line"><span>Turning data into</span></span>
+            <span class="line"><span class="grad">decisions</span></span>
+            <span class="line"><span>and ideas into products.</span></span>
+          </h1>
+          <div class="hero-role"><span>I'm Kiggundu Hamuza —</span> <span class="type" id="type"></span><span class="caret"></span></div>
+          <p class="hero-desc">Group Data Analyst at Picfare Group of Companies, Data Scientist, AI Engineer and Full-Stack Software Engineer based in Kampala. I build the dashboards that steer national-scale programmes, and the web, mobile and AI products that bring ideas to life.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary magnetic">View Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a href="#contact" class="btn btn-outline magnetic">Contact Me</a>
+            <a data-cv href="#" target="_blank" class="btn btn-outline magnetic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg> Download CV</a>
+          </div>
+          <div class="hero-socials">
+            <a data-github href="#" target="_blank" rel="noopener" class="glass" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.26.8-.58v-2.2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.33-1.76-1.33-1.76-1.1-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.92 1.23 3.22 0 4.6-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"/></svg></a>
+            <a data-linkedin href="#" target="_blank" rel="noopener" class="glass" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+            <a data-whatsapp href="#" target="_blank" rel="noopener" class="glass" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2c.2-.6.2-1.1.2-1.2l-.5-.3z"/></svg></a>
+            <a data-email href="#" class="glass" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orbit orbit-1"><i>AI</i></div>
+          <div class="orbit orbit-2"><i>BI</i></div>
+          <div class="portrait-wrap">
+            <div class="portrait tilt"><div class="portrait-ring"></div><img src="assets/img/photo.jpg" alt="Kiggundu Hamuza"></div>
+            <div class="float-card glass fc-1"><b>6+</b> yrs in data &amp; tech</div>
+            <div class="float-card glass fc-2"><b>Google</b> AI Professional Certificate</div>
+            <div class="float-card glass fc-3"><b>Group</b> Data Analyst · Picfare</div>
+            <div class="float-card glass fc-4"><b>AI</b> Engineer</div>
+            <div class="float-card glass fc-5"><b>Data</b> Scientist</div>
+            <div class="float-card glass fc-6"><b>Full-Stack</b> Developer</div>
+          </div>
+        </div>
+      </div>
+      <div class="container"><div class="stats" id="stats"></div></div>
+      <div class="scroll-hint">Scroll <i></i></div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><span>SQL</span><span>Power BI</span><span>Machine Learning</span><span>Generative AI</span><span>React</span><span>Next.js</span><span>Node.js</span><span>TypeScript</span><span>Java</span><span>Flutter</span><span>MongoDB</span><span>Prisma</span><span>Firebase</span><span>Docker</span><span>Vercel</span>
+        <span>Python</span><span>SQL</span><span>Power BI</span><span>Machine Learning</span><span>Generative AI</span><span>React</span><span>Next.js</span><span>Node.js</span><span>TypeScript</span><span>Java</span><span>Flutter</span><span>MongoDB</span><span>Prisma</span><span>Firebase</span><span>Docker</span><span>Vercel</span>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">About me</div>
+          <h2>From <span class="hl">spreadsheets</span> to systems</h2>
+          <p>A deliberate progression: systems administration, then software, then data and AI — and now leading analytics on programmes that matter nationally.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="reveal">I am a technology professional working at the point where <b>data, software and business decisions meet</b>. My path started in a bank's server room keeping a CRM alive, moved through IT and web development for a design studio, and grew into engineering and analytics.</p>
+            <p class="reveal">Today I lead data analysis across the <b>Picfare Group of Companies</b> — Picfare Industries, Nytil, Henley Energies, Henley Properties Limited, Drury Agro, Pic-Ed and Pan Africa Carriers — where I have served as Group Data Analyst for the <b>2026 General Elections ballot-production programme</b> and the <b>AFCON Pamoja 2027 project</b>. At Pic-Ed I wear two hats — data analyst and software engineer — building the Learning Management System and the pipelines that measure how learners actually progress.</p>
+            <p class="reveal">Outside work I ship products: a multi-vendor farmer marketplace across web and mobile, a published Flutter app, and a growing set of AI-powered tools. I hold Google's AI Professional Certificate and I am completing a BSc in Computer Science. The long-term goal is to build data and AI products that solve real problems for African businesses.</p>
+            <div class="about-points">
+              <div class="point glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg></div><div><b>Analytics that drive action</b><span>Dashboards executives actually use.</span></div></div>
+              <div class="point glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v1a4 4 0 0 1 4 4v1a4 4 0 0 1-4 4v1a4 4 0 0 1-8 0v-1a4 4 0 0 1-4-4v-1a4 4 0 0 1 4-4V6a4 4 0 0 1 4-4z"/></svg></div><div><b>AI-first builder</b><span>From prompts to deployed AI solutions.</span></div></div>
+              <div class="point glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg></div><div><b>Full-stack &amp; mobile</b><span>React, Next.js, Node, Java, Flutter.</span></div></div>
+              <div class="point glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div><b>Leads small teams</b><span>Mentoring analysts, documenting relentlessly.</span></div></div>
+            </div>
+          </div>
+          <div class="about-visual reveal">
+            <div class="code-card glass tilt">
+              <div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+<pre><span class="tk-c">// hamuza.profile.ts</span>
+<span class="tk-k">const</span> <span class="tk-p">hamuza</span> = {
+  role: [<span class="tk-s">"Data Analyst"</span>, <span class="tk-s">"Data Scientist"</span>,
+         <span class="tk-s">"AI Engineer"</span>, <span class="tk-s">"Software Engineer"</span>,
+         <span class="tk-s">"Computer Scientist"</span>],
+  based: <span class="tk-s">"Kampala, Uganda"</span>,
+  currently: <span class="tk-s">"Picfare Group of Companies"</span>,
+  flagship: [
+    <span class="tk-s">"2026 Elections ballot analytics"</span>,
+    <span class="tk-s">"AFCON Pamoja 2027 data programme"</span>,
+    <span class="tk-s">"Harvestly farmer marketplace"</span>,
+  ],
+  stack: {
+    data: [<span class="tk-s">"Python"</span>, <span class="tk-s">"SQL"</span>, <span class="tk-s">"Power BI"</span>],
+    ai:   [<span class="tk-s">"ML"</span>, <span class="tk-s">"GenAI"</span>, <span class="tk-s">"Prompting"</span>],
+    web:  [<span class="tk-s">"React"</span>, <span class="tk-s">"Next.js"</span>, <span class="tk-s">"Node"</span>],
+    mobile: [<span class="tk-s">"Flutter"</span>, <span class="tk-s">"Expo"</span>],
+  },
+  learning: <span class="tk-s">"always"</span>,
+};
+<span class="tk-k">export default</span> <span class="tk-p">hamuza</span>;</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Skills</div>
+          <h2>Skills built in the <span class="hl">field</span> and in the lab</h2>
+          <p>Hands-on competencies across analytics, AI engineering, software and infrastructure.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card glass tilt reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="8"/><rect x="12" y="6" width="3" height="12"/><rect x="17" y="13" width="3" height="5"/></svg></div>
+            <h3>Data Analysis &amp; BI</h3><p>Executive dashboards, KPI design, reconciliation and forecasting.</p>
+            <div class="sk"><div class="n">Power BI / Excel <span>95%</span></div><div class="bar"><i data-w="95"></i></div></div>
+            <div class="sk"><div class="n">SQL <span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+            <div class="sk"><div class="n">Python (pandas, NumPy) <span>88%</span></div><div class="bar"><i data-w="88"></i></div></div>
+            <div class="sk"><div class="n">Data storytelling <span>92%</span></div><div class="bar"><i data-w="92"></i></div></div>
+          </div>
+          <div class="skill-card glass tilt reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.5-6.5-2.8 2.8M8.3 15.7l-2.8 2.8m0-13 2.8 2.8m7.4 7.4 2.8 2.8"/></svg></div>
+            <h3>AI &amp; Machine Learning</h3><p>Model building, generative AI, prompt engineering and AI app deployment.</p>
+            <div class="sk"><div class="n">Machine Learning (scikit-learn) <span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+            <div class="sk"><div class="n">Deep Learning (TensorFlow) <span>78%</span></div><div class="bar"><i data-w="78"></i></div></div>
+            <div class="sk"><div class="n">Generative AI &amp; prompting <span>92%</span></div><div class="bar"><i data-w="92"></i></div></div>
+            <div class="sk"><div class="n">AI app building &amp; deployment <span>88%</span></div><div class="bar"><i data-w="88"></i></div></div>
+          </div>
+          <div class="skill-card glass tilt reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-4-14-2 20"/></svg></div>
+            <h3>Full-Stack Development</h3><p>Production web platforms from database to pixel.</p>
+            <div class="sk"><div class="n">React / Next.js / TypeScript <span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+            <div class="sk"><div class="n">Node / Express / Prisma <span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+            <div class="sk"><div class="n">Java / Spring Boot <span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+            <div class="sk"><div class="n">MongoDB / SQL Server / Firebase <span>86%</span></div><div class="bar"><i data-w="86"></i></div></div>
+          </div>
+          <div class="skill-card glass tilt reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+            <h3>Mobile Development</h3><p>Cross-platform apps shipped to real users.</p>
+            <div class="sk"><div class="n">Flutter / Dart <span>84%</span></div><div class="bar"><i data-w="84"></i></div></div>
+            <div class="sk"><div class="n">React Native / Expo <span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+            <div class="sk"><div class="n">Offline-first &amp; app store release <span>82%</span></div><div class="bar"><i data-w="82"></i></div></div>
+          </div>
+          <div class="skill-card glass tilt reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></div>
+            <h3>Systems &amp; Infrastructure</h3><p>Keeping platforms secure, available and fast.</p>
+            <div class="sk"><div class="n">Systems administration <span>88%</span></div><div class="bar"><i data-w="88"></i></div></div>
+            <div class="sk"><div class="n">Docker / Git / CI / Vercel <span>82%</span></div><div class="bar"><i data-w="82"></i></div></div>
+            <div class="sk"><div class="n">Networking &amp; cybersecurity <span>70%</span></div><div class="bar"><i data-w="70"></i></div></div>
+          </div>
+          <div class="skill-card glass tilt reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Leadership &amp; Delivery</h3><p>Leading analysts and shipping on deadline.</p>
+            <div class="sk"><div class="n">Stakeholder reporting <span>92%</span></div><div class="bar"><i data-w="92"></i></div></div>
+            <div class="sk"><div class="n">Team leadership &amp; mentoring <span>88%</span></div><div class="bar"><i data-w="88"></i></div></div>
+            <div class="sk"><div class="n">Critical thinking <span>93%</span></div><div class="bar"><i data-w="93"></i></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Experience</div>
+          <h2>From server rooms to <span class="hl">strategy rooms</span></h2>
+          <p>Six years across banking, creative industries and one of Uganda's largest manufacturing groups.</p>
+        </div>
+        <div class="timeline">
+          <div class="line-fill"></div>
+          <div class="tl-item reveal-x">
+            <div class="tl-card glass">
+              <div class="tl-head"><div><h3>Group Data Analyst &amp; Software Engineer</h3><div class="org">Picfare Group of Companies · Kampala</div></div><span class="when">2024 – Present</span></div>
+              <p class="subs">Group companies: Picfare Industries · Nytil · Henley Energies · Henley Properties Limited · Drury Agro · Pic-Ed · Pan Africa Carriers</p>
+              <ul>
+                <li><b>Group Data Analyst – 2026 General Elections ballot production:</b> owned the production-tracking and reconciliation data model across constituencies; daily quality-control and progress dashboards for management and the client so every batch was accounted for from print to dispatch.</li>
+                <li><b>Group Data Analyst – AFCON Pamoja 2027 project:</b> planning, procurement and delivery analytics with KPI dashboards and weekly steering reports.</li>
+                <li><b>Group business intelligence:</b> executive dashboards for sales, production, inventory and finance across all subsidiaries; trend analysis and forecasting for strategic planning.</li>
+                <li><b>Pic-Ed LMS:</b> architected and built a custom Learning Management System with learner-engagement pipelines and real-time performance tracking.</li>
+                <li>Standardised data governance and reporting templates; mentor junior analysts on SQL, Python and dashboard design.</li>
+              </ul>
+              <div class="chips"><span class="chip">Power BI</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Full-Stack</span><span class="chip">Leadership</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal-x">
+            <div class="tl-card glass">
+              <div class="tl-head"><div><h3>IT Officer &amp; Web Developer</h3><div class="org">Potters Design House · Kampala</div></div><span class="when">2020</span></div>
+              <ul>
+                <li>Technical support for creative teams; maintained hardware, software and network stability across design workstations and servers.</li>
+                <li>Managed digital assets, licences and backups; secured workstations and design servers; resolved performance issues across design tools.</li>
+                <li>Designed and developed company and client websites.</li>
+              </ul>
+              <div class="chips"><span class="chip">IT Support</span><span class="chip">Networking</span><span class="chip">Web Development</span></div>
+            </div>
+          </div>
+          <div class="tl-item reveal-x">
+            <div class="tl-card glass">
+              <div class="tl-head"><div><h3>Systems Administrator (CRM)</h3><div class="org">Stanbic Bank Uganda · Kampala</div></div><span class="when">2018</span></div>
+              <ul>
+                <li>Ensured performance, security and availability of the bank's CRM platform; managed user access, monitored system health and applied updates and patches.</li>
+                <li>Integrated CRM with other banking platforms alongside technical teams, in line with data-governance and IT policies.</li>
+              </ul>
+              <div class="chips"><span class="chip">CRM</span><span class="chip">Systems Administration</span><span class="chip">Data Governance</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Projects</div>
+          <h2>Work that keeps <span class="hl">decisions</span> moving</h2>
+          <p>A selection of analytics programmes, platforms and apps — some client and employer work, some built to prove a concept. Click any card for details.</p>
+        </div>
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="data">Data &amp; AI</button>
+          <button class="filter" data-filter="web">Web Apps</button>
+          <button class="filter" data-filter="mobile">Mobile</button>
+          <button class="filter" data-filter="java">Java</button>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Certifications &amp; training</div>
+          <h2>Formal validation alongside the <span class="hl">practical work</span></h2>
+          <p>Current, verifiable credentials — click Verify on any Google certificate to view the certificate and open its Coursera verification page.</p>
+        </div>
+        <div class="cert-grid" id="cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION + REFERENCES ================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="two-col">
+          <div>
+            <div class="section-head" style="margin-bottom:30px">
+              <div class="eyebrow">Education</div>
+              <h2>Always <span class="hl">learning</span></h2>
+            </div>
+            <div class="edu-list">
+              <div class="edu glass reveal"><span class="when">2025 – Present</span><div><b>BSc Computer Science</b><span>Victoria University, Uganda</span></div></div>
+              <div class="edu glass reveal"><span class="when">2025 – Present</span><div><b>Ethical Hacking &amp; Cybersecurity</b><span>Cisco Networking Academy</span></div></div>
+              <div class="edu glass reveal"><span class="when">2024 – 2025</span><div><b>Data Science with Artificial Intelligence</b><span>WorldQuant University, USA</span></div></div>
+              <div class="edu glass reveal"><span class="when">2023 – 2024</span><div><b>Artificial Intelligence</b><span>ALX Africa, South Africa</span></div></div>
+              <div class="edu glass reveal"><span class="when">2023 – 2024</span><div><b>Data Analysis</b><span>Symbiosis Centre for Distance Learning (SCDL), India · via Pic-Ed</span></div></div>
+              <div class="edu glass reveal"><span class="when">2022 – 2024</span><div><b>Full-Stack Development / Software Engineering</b><span>AccioJob, India</span></div></div>
+              <div class="edu glass reveal"><span class="when">2016 – 2018</span><div><b>Information Technology Science</b><span>Uganda Institute of Information &amp; Communications Technology (UICT)</span></div></div>
+            </div>
+          </div>
+          <div>
+            <div class="section-head" style="margin-bottom:30px">
+              <div class="eyebrow">Awards</div>
+              <h2>Recognised <span class="hl">excellence</span></h2>
+            </div>
+            <div class="award-list">
+              <div class="award-item glass reveal"><span class="medal">🏅</span><div><b>Academic Star Medal in Data Analytics</b><span>2024 · Pic-Ed – Eduskill</span></div></div>
+              <div class="award-item glass reveal"><span class="medal">🏆</span><div><b>Award for Excellence in Artificial Intelligence</b><span>2024 · ALX Africa</span></div></div>
+              <div class="award-item glass reveal"><span class="medal">🎖️</span><div><b>First Class Distinction Award in ITS</b><span>2018 · UICT</span></div></div>
+            </div>
+            <div class="section-head" style="margin:40px 0 20px">
+              <div class="eyebrow">References</div>
+            </div>
+            <div class="ref-card glass reveal"><b>Mr. Mubiru Richard</b><span>Director Corporate Affairs, Picfare Group of Companies</span><a href="mailto:richardmubiru2015@gmail.com">richardmubiru2015@gmail.com</a></div>
+            <div class="ref-card glass reveal"><b>Mr. Kiggundu Hamiis</b><span>Businessman</span><a href="tel:+256701651400">+256 701 651 400</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Contact</div>
+          <h2>Let's build what <span class="hl">you're planning.</span></h2>
+          <p>Analytics engagements, AI solutions, web or mobile products, or just a technical conversation — send a message and I will reply personally.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a data-email href="#" class="ci glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><b>Email</b><span>kiggunduhamuza16@gmail.com</span></div></a>
+            <a data-phone href="#" class="ci glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><b>Phone</b><span>+256 755 687 985</span></div></a>
+            <a data-whatsapp href="#" target="_blank" rel="noopener" class="ci glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2c.2-.6.2-1.1.2-1.2l-.5-.3z"/></svg></div><div><b>WhatsApp</b><span>Chat on WhatsApp</span></div></a>
+            <div class="ci glass reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Location</b><span>Kampala – Rubaga, Uganda</span></div></div>
+          </div>
+          <form class="form glass reveal" id="contact-form">
+            <div class="form-row">
+              <div class="field"><label for="name">Name</label><input id="name" name="name" required placeholder="Your name"></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@company.com"></div>
+            </div>
+            <div class="field"><label for="company">Company</label><input id="company" name="company" placeholder="Optional"></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" required placeholder="Tell me about the project, the data or the problem…"></textarea></div>
+            <button type="submit" class="btn btn-primary magnetic">Send message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4z"/></svg></button>
+            <div class="form-status" id="form-status" aria-live="polite"></div>
+            <p class="form-note">Submitting opens your email client with the message pre-filled.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <a href="#top" class="brand"><span class="mark">KH</span> Kiggundu Hamuza</a>
+      <p>© <span id="year"></span> Kiggundu Hamuza · Data Analyst · Data Scientist · AI Engineer · Full-Stack Developer / Software Engineer · Computer Scientist · Kampala</p>
+      <div class="links"><a data-github href="#" target="_blank" rel="noopener">GitHub</a><a data-linkedin href="#" target="_blank" rel="noopener">LinkedIn</a><a data-whatsapp href="#" target="_blank" rel="noopener">WhatsApp</a><a data-email href="#">Email</a></div>
+    </div>
+  </footer>
+
+  <button id="to-top" class="icon-btn glass" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg></button>
+
+  <!-- Project modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-bg" data-close></div>
+    <div class="modal-card">
+      <button class="icon-btn modal-close" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-body">
+        <h3 id="modal-title"></h3>
+        <div class="meta" id="modal-meta"></div>
+        <p id="modal-desc"></p>
+        <div class="tags" id="modal-tags"></div>
+        <div class="links" id="modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate lightbox -->
+  <div class="modal cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+    <div class="modal-bg" data-cert-close></div>
+    <div class="modal-card">
+      <button class="icon-btn modal-close" data-cert-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <img id="cert-modal-img" src="" alt="">
+      <div class="modal-body">
+        <h3 id="cert-modal-title"></h3>
+        <div class="meta" id="cert-modal-meta"></div>
+        <div class="links" id="cert-modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
